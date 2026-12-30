@@ -71,7 +71,7 @@ static volatile wdg_reset_tracker_t g_wdg_tracker;
 ## Integration Guide
 
 <details open>
-<summary><b>1. Linker Script (<code>STM32L4Q5CGTX_FLASH_SIL2.ld</code>)</b></summary>
+<summary><b>1. Linker Script (<code>Linker.ld</code>)</b></summary>
 
 Add `.noinit (NOLOAD)` inside `SECTIONS { ... }` (outside `.bss`) in the **active** linker script configured under *Properties → C/C++ Build → Settings → MCU GCC Linker → General → Linker Script (-T)*:
 
