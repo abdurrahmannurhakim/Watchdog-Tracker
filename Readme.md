@@ -157,7 +157,6 @@ int main(void) {
 }
 ```
 </details>
----
 
 ## API Reference
 
